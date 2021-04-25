@@ -33,4 +33,4 @@
 Если все успешно, то светодиод начинает мигать - 3 секунды светит, 3 секунды пауза.
 
 Видео по сборке:
-[![Видео](https://github.com/dbprof/attiny-blink-test/blob/main/video.png)](https://youtu.be/BIVwhvmibDc)
+[![Видео](https://github.com/dbprof/attiny-blink-test/blob/main/video2.png)](https://youtu.be/_aGBYGrZLdw)
