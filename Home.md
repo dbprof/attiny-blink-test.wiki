@@ -3,7 +3,7 @@
 Для этого прошьем их при помощи Arduino NANO и помигаем зеленым светодиодом.
 Собераем на макетке по схеме.
 
-![Схема подключения](https://github.com/dbprof/attiny-blink-test/blob/main/schema.png)
+![Схема подключения](https://github.com/dbprof/attiny-blink-test/blob/main/schema.jpg)
 
 Понадобится:
 * 1х Arduino NANO - https://aliexpress.ru/item/32647196840.html
