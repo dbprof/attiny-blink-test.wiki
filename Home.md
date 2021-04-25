@@ -1,7 +1,7 @@
 # ATTINY85 ATTINY13A BLINK TEST
 Подключаем и проверяем микроконтроллеры ATtiny85 ATtiny13A с помощью Arduino NANO в среде Arduino IDE.
 Для этого прошьем их при помощи Arduino NANO и помигаем зеленым светодиодом.
-Собераем на макетке по схеме.
+Собераем на макетке по схеме:
 
 ![Схема подключения](https://github.com/dbprof/attiny-blink-test/blob/main/schema.jpg)
 
