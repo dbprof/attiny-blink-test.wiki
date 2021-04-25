@@ -11,7 +11,7 @@
 * 2х Breadboard мини - https://aliexpress.ru/item/4000515189300.html
 
 1. Подготовка Arduino NANO:
-* -запускаем Arduino IDE
+> * -запускаем Arduino IDE
 * -открываем скетч ArduinoISP (Файл>Примеры>11.ArduinoISP)
 * -подключаем Ардуино к компьютеру и загружаем в нее скетч
 
