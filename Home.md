@@ -5,10 +5,10 @@
 ![Схема подключения](https://github.com/dbprof/attiny-blink-test/blob/main/schema.png)
 
 Понадобится:
-1х Arduino NANO - https://aliexpress.ru/item/32647196840.html
-1х ATtiny85 - https://aliexpress.ru/item/32952262601.html - 117р.
-1х ATTINY13A - https://aliexpress.ru/item/33017673622.html - 42р.
-2х Breadboard мини - https://aliexpress.ru/item/4000515189300.html
+* 1х Arduino NANO - https://aliexpress.ru/item/32647196840.html
+* 1х ATtiny85 - https://aliexpress.ru/item/32952262601.html - 117р.
+* 1х ATTINY13A - https://aliexpress.ru/item/33017673622.html - 42р.
+* 2х Breadboard мини - https://aliexpress.ru/item/4000515189300.html
 
 1. Подготовка Arduino NANO:
 -запускаем Arduino IDE
